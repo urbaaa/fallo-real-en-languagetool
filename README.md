@@ -29,7 +29,7 @@ Creado sobre el commit `39fb0d0859ce780ce5fabb503ca3f1bbbd5a0050` de LanguageToo
 ```sh
 git clone https://github.com/languagetool-org/languagetool
 cd languagetool
-git am /ruta/a/0001-es-accept-osfera-variants.patch
+git am --keep-non-patch /ruta/a/0001-es-accept-osfera-variants.patch
 mvn install -DskipTests -pl languagetool-language-modules/es -am
 mvn test -pl languagetool-language-modules/es
 ```
